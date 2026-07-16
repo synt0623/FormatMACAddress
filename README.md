@@ -7,7 +7,7 @@ CSVファイルのMACアドレスの表記を整形する
 ## 引数
     $columnName :カラム名
     $columnNo : カラム列番号。1から数える
-columnName、columnNoのどちらかで、指定する。
+    columnName、columnNoのどちらかで、指定する。
     
     $delimiter：整形後の区切り文字。なしの場合は、""で指定。 
     $in_filename：読み込むCSV
