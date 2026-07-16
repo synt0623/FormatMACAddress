@@ -1,5 +1,6 @@
 # FormatMACAddress
 CSVファイルのMACアドレスの表記を整形する
+MACアドレス以外のカラムはそのまま出力する。
 
 # CSV
 カラム名の行を先頭に必須
@@ -13,4 +14,6 @@ CSVファイルのMACアドレスの表記を整形する
     $in_filename：読み込むCSV
     $out_filename：書き出すCSV
     $Upper：大文字表記にする場合は、$trueを指定する
-    
+
+# 実行方法
+　pwsh MACアドレス汎用.ps1 -columnName "MACAddress" -delimiter "-" -in_filename input.csv -out_filename output.csv
